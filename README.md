@@ -48,7 +48,7 @@ O dashboard exibirá automaticamente os dados atualizados.
 
 ## Preview
 
-[(Preview:)](https://andersonfmartins.github.io/dashboard-clima/)
+[Dashboard App](https://andersonfmartins.github.io/dashboard-clima/)
 
 
 
