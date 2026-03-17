@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Clima</title>
+
+<link rel="stylesheet" href="./styles/style.css">
+
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>Dashboard</h2>
+        <ul>
+            <li>Home</li>
+            <li>Relatórios</li>
+            <li>Configurações</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <h1>Clima em Tempo Real</h1>
+
+        <div class="busca">
+            <input type="text" id="cidade" placeholder="Digite a cidade">
+            <button onclick="buscarClima()">Buscar</button>
+            <button onclick="usarLocalizacao()">Usar local atual</button>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Cidade</h3>
+                <p id="nomeCidade">-</p>
+            </div>
+
+            <div class="card">
+                <h3>Temperatura</h3>
+                <p id="temperatura">-</p>
+            </div>
+
+        </div>
+
+        <canvas id="grafico"></canvas>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="./scripts/script.js"></script>
+
+</body>
+</html>
