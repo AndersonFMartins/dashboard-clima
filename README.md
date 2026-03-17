@@ -48,7 +48,7 @@ O dashboard exibirá automaticamente os dados atualizados.
 
 ## Preview
 
-Adicione aqui uma imagem do projeto:
+[(Preview:)](https://andersonfmartins.github.io/dashboard-clima/)
 
 
 
@@ -63,12 +63,3 @@ Este projeto foi desenvolvido para praticar:
 * Uso de async/await
 * Integração com APIs do navegador
 * Criação de dashboards com gráficos
-
----
-
-## Aprendizados
-
-* Integração com APIs externas
-* Uso de bibliotecas JavaScript
-* Tratamento de erros em requisições
-* Atualização dinâmica de dados na interface
